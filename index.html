@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sreevarshini Srinivasan, Data and AI Engineer</title>
-  <meta name="description" content="Data and AI engineer building production ETL/ELT pipelines, lakehouse architectures, cloud infrastructure and data quality systems for ML. M.S. Data Science, University of Maryland.">
+  <title>Sreevarshini Srinivasan, AI and Data Solutions Engineer</title>
+  <meta name="description" content="AI and data solutions engineer building production ETL/ELT pipelines, lakehouse architectures, cloud infrastructure and data quality systems for ML. M.S. Data Science, University of Maryland.">
   <meta name="author" content="Sreevarshini Srinivasan">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sreevarshini Srinivasan, Data and AI Engineer">
-  <meta property="og:description" content="I architect AI systems and the infrastructure they depend on.">
+  <meta property="og:title" content="Sreevarshini Srinivasan, AI and Data Solutions Engineer">
+  <meta property="og:description" content="Architecting AI solutions and the infrastructure they depend on.">
   <meta property="og:image" content="https://sreevarshinii.github.io/assets/images/portrait.jpg">
   <meta property="og:url" content="https://sreevarshinii.github.io/">
-  <meta name="theme-color" content="#f5f1e9">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f5f1e9'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%239a3b1b'%3ESS%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0d10' rx='12'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,Menlo,monospace' font-size='26' text-anchor='middle' fill='%235fe3b5'%3Esv_%3C/text%3E%3C/svg%3E">
 
   <script>document.documentElement.classList.add("js");</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,450;6..72,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,13 +31,14 @@
           <img class="avatar" src="assets/images/avatar.jpg" width="256" height="256" alt="">
           <span class="identity-text">
             <span class="identity-name">Sreevarshini Srinivasan</span>
-            <span class="identity-role">Data and AI engineer</span>
+            <span class="identity-role">AI and Data Solutions Engineer</span>
           </span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
       <div class="sidebar-panel" id="site-nav">
         <nav aria-label="Sections">
+          <p class="nav-label" aria-hidden="true">~/sreevarshini</p>
           <ul class="section-nav">
             <li><a href="#experience" data-panel="experience">Experience</a></li>
             <li><a href="#projects" data-panel="projects">Projects</a></li>
@@ -56,29 +57,31 @@
 
     <main id="main">
       <section class="hero" id="top" aria-labelledby="hero-title">
-        <p class="mono">Data and AI engineer, College Park, MD</p>
-        <h1 id="hero-title">I architect AI systems and the infrastructure they depend on.</h1>
-        <p class="hero-lede">
-          Production data engineering on Databricks, PySpark and Azure for retail MNCs in the Middle East. Built cloud infrastructure on AWS with Terraform from scratch to support multimodal data. Built agentic AI for a research lab. Now working on fine-tuning LLMs and multimodal systems. M.S. in Data Science, University of Maryland (May 2026).
-        </p>
-        <p class="mono">Open to Data Engineer, AI and ML roles.</p>
+        <p class="prompt">whoami <span class="mono">&mdash; AI and Data Solutions Engineer</span></p>
+        <h1 id="hero-title">Architecting AI Solutions and the infrastructure they depend on.<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="hero-lede">I build the pipelines that get the data right, the models that learn from it and the apps people use.</p>
+        <p class="status">Open to Data Engineer, AI and ML roles</p>
       </section>
 
       <section class="panel" id="experience" aria-labelledby="experience-title">
         <div class="section-head">
+          <p class="prompt" aria-hidden="true">cat experience.log</p>
           <h2 id="experience-title" tabindex="-1">Experience</h2>
           <p>Cloud infrastructure, retail data platforms and AI engineering, newest first.</p>
         </div>
         <ol class="roles">
           <li class="role">
             <div class="role-label">
-              <h3>AI Engineer</h3>
-              <p class="role-org">Balanx Bio</p>
+              <h3>AI Software Engineer</h3>
+              <p class="role-org">HFunds</p>
+              <p class="role-meta">September 2026 to present<br>Remote</p>
             </div>
             <div class="role-body">
+              <p class="role-summary">I turn long-form video into short, shareable content using AI.</p>
               <ul class="bullets">
-                <li>Designed and redesigned agent reasoning architecture, restructuring an LLM emotional-response conditioning system into an independent Vision + Audio multimodal design to resolve conflicting signal inputs and improve model reasoning quality.</li>
-                <li>Built, deployed and debugged the full technical lifecycle: orchestrating production inference pipelines on AWS Glue and S3, and serving the model through an Amazon Bedrock endpoint with guardrails for reliable behavior.</li>
+                <li>Designed and deployed a pipeline on Kubernetes that turns 5,000+ minutes of video into vertical Instagram Shorts.</li>
+                <li>Combined Whisper transcription, vLLM model serving and Celery job queues.</li>
+                <li>Added a human review step where the models fell short.</li>
               </ul>
             </div>
           </li>
@@ -137,6 +140,7 @@
 
       <section class="panel" id="projects" aria-labelledby="projects-title">
         <div class="section-head">
+          <p class="prompt" aria-hidden="true">ls ./projects</p>
           <h2 id="projects-title" tabindex="-1">Projects</h2>
           <p>Three flagship data and AI infrastructure builds, then other machine learning and LLM projects.</p>
         </div>
@@ -246,6 +250,7 @@
 
       <section class="panel" id="skills" aria-labelledby="skills-title">
         <div class="section-head">
+          <p class="prompt" aria-hidden="true">cat stack.yaml</p>
           <h2 id="skills-title" tabindex="-1">Skills</h2>
           <p>Grouped by the work they support.</p>
         </div>
@@ -264,6 +269,7 @@
 
       <section class="panel" id="education" aria-labelledby="education-title">
         <div class="section-head">
+          <p class="prompt" aria-hidden="true">cat education.md</p>
           <h2 id="education-title" tabindex="-1">Education and certifications</h2>
         </div>
         <div class="pair">
